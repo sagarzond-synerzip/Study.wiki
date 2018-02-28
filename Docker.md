@@ -10,4 +10,12 @@
 * Forcefully kill docker container : **docker kill <container id>**
 * Mount local folder into docket container : docker run -tdv $HOSTDIR:$DOCKERDIR <docker image name> 
             * v: volume
-* 
+* Start docker container: **docker start <container id>**
+* Restart docker container: **docker restart <container id>**
+* Pauses a running container, "freezing" it in place: **docket pause <container id>**
+* Connect to running container : docker attach <container id>
+* Get logs of running container : docker logs <container id>
+* Get info on a container (including IP address) : docker inspect <container id>
+* Get running process inside container : docker top <container id>
+* Shows containers' resource usage statistics : docker stats <container id>
+* Shows all container resource usage statistics : docker stats --all
