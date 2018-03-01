@@ -13,9 +13,14 @@
 * Start docker container: **docker start <container id>**
 * Restart docker container: **docker restart <container id>**
 * Pauses a running container, "freezing" it in place: **docket pause <container id>**
-* Connect to running container : docker attach <container id>
-* Get logs of running container : docker logs <container id>
-* Get info on a container (including IP address) : docker inspect <container id>
-* Get running process inside container : docker top <container id>
-* Shows containers' resource usage statistics : docker stats <container id>
-* Shows all container resource usage statistics : docker stats --all
+* Connect to running container : **docker attach <container id>**
+* Get logs of running container : **docker logs <container id>**
+* Get info on a container (including IP address) : **docker inspect <container id>**
+* Get running process inside container : **docker top <container id>**
+* Shows containers' resource usage statistics : **docker stats <container id>**
+* Shows all container resource usage statistics : **docker stats --all**
+* Start docker container interactivly : **docker run -it ubuntu**
+* Search docker images : **docker search ubuntu**
+* Pull docker images : **docker pull ubuntu:<version/tag>** (By default tag considered as latest)
+* Compare your updated container with base container : **docker diff <container id>** (Docker images are read only but we can make changes into docker container.)
+* Commit changes made into docker images: **docker commit <container id>**
