@@ -8,7 +8,7 @@
 * Removing docker container : **docker rm <container id>**
 * Stop docker container : **docker stop <container id>**
 * Forcefully kill docker container : **docker kill <container id>**
-* Mount local folder into docket container : docker run -tdv $HOSTDIR:$DOCKERDIR <docker image name> 
+* Mount local folder into docket container : **docker run -tdv $HOSTDIR:$DOCKERDIR <docker image name> **
             * v: volume
 * Start docker container: **docker start <container id>**
 * Restart docker container: **docker restart <container id>**
