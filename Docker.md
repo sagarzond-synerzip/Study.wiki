@@ -1,6 +1,7 @@
 ### Docker commands:
 * Create docker container in background : **docker run -td ubuntu**
 * List down all running container : **docker ps -a**
+* Get last running container : **docker ps -l**
 * List down docker images : **docker images**
 * Get name of container : **docker ps**
 * Execute command in docker container : **docker exec -it <container name> <command>**
@@ -23,3 +24,6 @@
 * Pull docker images : **docker pull ubuntu:<version/tag>** (By default tag considered as latest)
 * Compare your updated container with base container : **docker diff <container id>** (Docker images are read only but we can make changes into docker container.)
 * Commit changes made into docker images: **docker commit <container id>**
+* Above command just create docker image with empty name. For adding name to image : **docker tag image-id given-name**
+* Copy file from source machine directory to docker container : **docker cp source-file docker-id:container-dir**
+* Remove docker image : **docker rmi image-name**
