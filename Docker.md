@@ -27,3 +27,8 @@
 * Above command just create docker image with empty name. For adding name to image : **docker tag image-id given-name**
 * Copy file from source machine directory to docker container : **docker cp source-file docker-id:container-dir**
 * Remove docker image : **docker rmi image-name**
+* Steps to create docker image from Dockerfile
+1. Create file : **Dockerfile**
+2. Add commands in file created by step-1
+3. Execute command in same directory : **docker build -t tag-name . **
+* check/see image history (commands to be executed while creating docker image) : **docker history image-name**
