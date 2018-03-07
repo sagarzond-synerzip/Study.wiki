@@ -33,3 +33,4 @@
 3. Execute command in same directory : **docker build -t tag-name . **
 * check/see image history (commands to be executed while creating docker image) : **docker history image-name**
 * Publish docker container to all : **docker run -d -P(publish all) image-name**
+* Expose port to outside: **docker run -td -p 80:8080(host-machine-port:container-port) image-name**
