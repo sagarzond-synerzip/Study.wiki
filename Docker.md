@@ -32,3 +32,4 @@
 2. Add commands in file created by step-1
 3. Execute command in same directory : **docker build -t tag-name . **
 * check/see image history (commands to be executed while creating docker image) : **docker history image-name**
+* Publish docker container to all : **docker run -d -P(publish all) image-name**
