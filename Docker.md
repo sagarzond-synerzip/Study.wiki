@@ -35,3 +35,9 @@
 * Publish docker container to all : **docker run -d -P(publish all) image-name**
 * Expose port to outside: **docker run -td -p 80:8080(host-machine-port:container-port) image-name**
 * Remove all docker container : **docker rm $(docker ps -aq)**
+* Sharing folder between container : 
+1. Create first container with name as dev with folder (/var/myvolume) : **docker run -it --name dev -v /var/myvolume ubuntu**
+2. Create second container with name as qa and mounting first container volume : **docker run -it --name qa --volumes-from dev ubuntu**
+* Linking 2 container like server + db : 
+1. Create database container of name db : **docker run -it --name db ubuntu**
+2. Link API container to db container : **docker run -it --name api --link db:mydb ubuntu**
