@@ -41,3 +41,41 @@
 * Linking 2 container like server + db : 
 1. Create database container of name db : **docker run -it --name db ubuntu**
 2. Link API container to db container : **docker run -it --name api --link db:mydb ubuntu**
+* Remove docker container after exiting container : ** docker run -it --rm --name dev ubuntu **
+* Find out IP of docker container : **docker inspect dev | grep IP**
+* -w option used to set working directory for container : **docker run -td --rm --name dev -w /home ubuntu**
+* ADD command is similar to COPY but with more capability:
+1) It can take source(file/picture) as URL
+2) If the source is a tar file then it would untar it at the destination
+* Instruction format : 
+
+* Instruction format:
+1) Shell form
+   <instruction> <command>
+   CMD echo "This is shell form"
+2) Exec form
+   <instruction> ["executable", "param1", "param2", ...]
+   CMD ["/bin/echo", "This is exec form"]
+
+* Instruction can be classified into 2 groups
+1) Build time instructions
+   FROM, MAINTAINER, RUN, ADD, COPY, USER, EXPOSE, WORKDIR ..etc
+2) Runtime instructions
+   CMD, ENTRYPOINT
+
+* CMD: This is a runtime instruction means that it would be executed when the container is started from the resulting image.
+    There can be only 1 CMD instruction in a Dockerfile.
+    If you specify more than 1 CMD instruction then only the last one would be taken into consideration.
+
+* CMD vs ENTRYPOINT: The difference between CMD and ENTRYPOINT is that the default command is not changed and anything passed while instantiating the image with ENTRYPOINT command is taken as an argument.
+
+* Dangling Images: DI are the images who has REPOSITORY or TAG is <none>
+  Dangling images are created due to using same image name in the build command.
+  Find out dangling images: **docker images --filter=dangling=true**
+  Deleting dangling images: **docker rmi $(docker images -q --filter=dangling=true)**
+
+* WORKDIR: The WORKDIR instruction sets the working directory for any RUN, CMD, ENTRYPOINT, COPY and ADD instructions that follow it in the Dockerfile. If the WORKDIR doesn't exist, it will be created even if it's not used in any subsequent Dockerfile instruction.
+
+* ENV: With ENV instruction we set environment variables which would be available inside the container for future reference.
+  ENV <key> <value>
+  ENV <key>=<value> <key>=<value>
