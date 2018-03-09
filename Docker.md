@@ -77,5 +77,5 @@
 * WORKDIR: The WORKDIR instruction sets the working directory for any RUN, CMD, ENTRYPOINT, COPY and ADD instructions that follow it in the Dockerfile. If the WORKDIR doesn't exist, it will be created even if it's not used in any subsequent Dockerfile instruction.
 
 * ENV: With ENV instruction we set environment variables which would be available inside the container for future reference.
-  ENV <key> <value>
-  ENV <key>=<value> <key>=<value>
+  ENV key value
+  ENV key=value key=value
