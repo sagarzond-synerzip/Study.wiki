@@ -79,3 +79,7 @@
 * ENV: With ENV instruction we set environment variables which would be available inside the container for future reference.
   ENV key value
   ENV key=value key=value
+
+* container stats: **docker stats container-name**
+* docker container commands:
+a. Create a new image from container changes: **docker container commit container-name sagar/image-name:image-tag**
